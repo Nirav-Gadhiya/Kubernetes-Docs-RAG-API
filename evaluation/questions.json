@@ -1,0 +1,69 @@
+
+[
+  {
+    "id": 1,
+    "question": "What is a Kubernetes Pod?",
+    "expected_sources": [
+      "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/pods/"
+    ],
+    "out_of_scope": false
+  },
+  {
+    "id": 2,
+    "question": "What is the purpose of a Kubernetes Deployment?",
+    "expected_sources": [
+      "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+    ],
+    "out_of_scope": false
+  },
+  {
+    "id": 3,
+    "question": "How does a Kubernetes Service expose an application?",
+    "expected_sources": [
+      "https://v1-33.docs.kubernetes.io/docs/concepts/services-networking/service"
+    ],
+    "out_of_scope": false
+  },
+  {
+    "id": 4,
+    "question": "What is the difference between liveness and readiness probes?",
+    "expected_sources": [
+      "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/"
+    ],
+    "out_of_scope": false
+  },
+  {
+    "id": 5,
+    "question": "What is a Kubernetes ConfigMap?",
+    "expected_sources": [
+      "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/configmap/"
+    ],
+    "out_of_scope": false
+  },
+  {
+    "id": 6,
+    "question": "How are Kubernetes Secrets used?",
+    "expected_sources": [
+      "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/secret/"
+    ],
+    "out_of_scope": false
+  },
+  {
+    "id": 7,
+    "question": "Who won the FIFA World Cup in 2022?",
+    "expected_sources": [],
+    "out_of_scope": true
+  },
+  {
+    "id": 8,
+    "question": "What is the capital of France?",
+    "expected_sources": [],
+    "out_of_scope": true
+  },
+  {
+    "id": 9,
+    "question": "What is the weather in London today?",
+    "expected_sources": [],
+    "out_of_scope": true
+  }
+]

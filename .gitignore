@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE
+.vscode/
+
+# ChromaDB
+storage/chroma_db/
+
+# Cache
+data/cache/
+
+# Raw and generated data
+data/raw/
+data/processed/
+
+# OS
+.DS_Store
+Thumbs.db

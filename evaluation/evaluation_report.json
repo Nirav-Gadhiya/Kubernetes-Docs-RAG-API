@@ -1,0 +1,11 @@
+{
+    "total_questions": 9,
+    "in_scope_questions": 6,
+    "successful_retrievals": 6,
+    "retrieval_accuracy_percent": 100.0,
+    "out_of_scope_questions": 3,
+    "correct_refusals": 3,
+    "refusal_accuracy_percent": 100.0,
+    "total_failures": 0,
+    "failures": []
+}

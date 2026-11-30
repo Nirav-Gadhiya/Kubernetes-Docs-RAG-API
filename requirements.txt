@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+requests
+beautifulsoup4
+lxml
+sentence-transformers
+chromadb
+google-genai
+python-dotenv
+pydantic-settings
+pytest
+httpx
